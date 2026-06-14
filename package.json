@@ -10,10 +10,15 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native/new-app-screen": "0.81.1",
     "react": "19.1.0",
     "react-native": "0.81.1",
-    "@react-native/new-app-screen": "0.81.1",
-    "react-native-safe-area-context": "^5.5.2"
+    "react-native-ble-advertiser": "^0.0.17",
+    "react-native-ble-plx": "^3.5.0",
+    "react-native-device-info": "^14.0.4",
+    "react-native-safe-area-context": "^5.6.1",
+    "react-native-uuid": "^2.0.3",
+    "uuid": "^11.1.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
